@@ -165,6 +165,8 @@
         World.updateWorld(world, dt, { dx: 0, dy: 0, sprint: false });
       }
 
+      global.__game.world = world;
+      global.__game.ui = ui;
       if (ui.screen === 'title') {
         backdropWorld.player.px += dt * 0.35;
         if (backdropWorld.player.px > backdropWorld.maze.width - 4) backdropWorld.player.px = 2;
